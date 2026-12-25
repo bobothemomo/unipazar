@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UniPazar</string>
+    <string name="title_activity_main">UniPazar</string>
+    <string name="package_name">com.bobothemomo.unipazar</string>
+    <string name="custom_url_scheme">com.bobothemomo.unipazar</string>
+</resources>

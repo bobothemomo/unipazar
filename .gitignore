@@ -1,0 +1,30 @@
+node_modules/
+dist/
+*.log
+
+# Android builds
+*.apk
+*.aab
+android/.gradle/
+android/build/
+android/app/build/
+android/**/build/
+android/local.properties
+android/captures/
+
+# Signing key and other secrets
+*.keystore
+*.jks
+android/*keystore.properties
+.env
+.env.*
+
+# Editors and system files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Raw screenshots the onboarding pictures were cut from
+art/kaynak/
