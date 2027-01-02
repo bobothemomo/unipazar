@@ -67,7 +67,7 @@ export function CategoriesTab() {
           <button key={c.id} onClick={() => go({ name: 'category', id: c.id })}>
             <Photo src={c.photo} />
             <b>{show(c.name)}</b>
-            <small>{L(`${count(c.id)} ilan`, `${count(c.id)} listings`)}</small>
+            <small>{L(`${count(c.id)} ilan`, `${count(c.id)} ${count(c.id) === 1 ? 'listing' : 'listings'}`)}</small>
           </button>
         ))}
       </div>

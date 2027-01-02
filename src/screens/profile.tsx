@@ -250,7 +250,7 @@ export const AboutPage = () => (
       <p>{L('UniPazar, Hacettepe öğrencilerinin kullanmadıkları eşyaları kampüste satması ve takas etmesi için tasarlandı. Amaç, dönem sonunda atılan kitap, lamba ve bisikletlerin yeni bir sahibi olması.', 'UniPazar was designed so Hacettepe students can sell and swap things they no longer use on campus. The goal is a new owner for the books, lamps and bikes that are thrown away at the end of term.')}</p>
       <p>{L('Arayüz ve kullanıcı deneyimi tasarımı ile uygulama Barış Değirmenci’ye ait.', 'Interface, user experience and app by Barış Değirmenci.')}</p>
       <p>{L('Bu bir portfolyo demosudur, Hacettepe Üniversitesi ile resmi bir bağı yoktur. İlanlar ve kişiler örnektir, ürün görselleri bu proje için hazırlandı.', 'This is a portfolio demo with no official link to Hacettepe University. Listings and people are samples, the product pictures were made for this project.')}</p>
-      <p className="muted">{L('Sürüm', 'Version')} 1.0.0</p>
+      <p className="muted">{L('Sürüm', 'Version')} 1.0.1</p>
     </div>
   </Page>
 );
